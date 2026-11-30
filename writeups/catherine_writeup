@@ -1,0 +1,13 @@
+1) Our method of saving the run of the program changed significantly from the spec. Initially, we had intended to save the instance of the run as a .txt file, then write code that reads the file if we needed to access the data from previous runs. Now, we use serialization in order to save the data in the form of bytes and to make it easier to transfer data. It also makes it easier to save the object types and data structures.
+
+2) Initially, to separation of concerns meant breaking up typical class structures to ensure each class is either a model, controller, or view class.​ Now, it means a design method that helps the code be easier to navigate and make it easier for teammates to separate responsibilities.
+
+3) MVC definitely helped with making sure our team members worked on files they felt most confident about. Additionally, even though it made it so we had to manage a significantly higher amount of files, it helped make it so that we could change local variable names to what we see fit.
+
+4) Implementing the D4 feature revealed that even though it was doable, it could’ve been done much better and easier. I think a spec doc, or follow up doc that was more in depth with method signatures and names and was easier to understand, could combat this if we were to start over.
+
+5) MVC definitely felt like overhead when it came to programming the controller and view classes. Intuitively, the controller classes felt like they could’ve encompassed the view classes’ methods. In order to handle this, I had to properly separate and understand which classes and methods belonged to the controller and the view, and I had to communicate with my team members to ensure that there was no replication of methods across the controller and multiple view classes.
+
+6) In Project 1​, I treated GenAI like a debugger. It was good with providing clarification on input validation​, and it was really helpful with finding smaller mistakes, especially discrepancies in variable names​ between different classes. 
+  In Project 2​, I treated GenAI as a debugger and an assistant. It was good with making sure that logic regarding node and queue structure is sound and consistent, and it was good with creating JUnit test files​.
+  In Project 3​, I treated GenAI as a debugger, an assistant, and a teacher. Including what I’ve learned from the past two projects, GenAI was really helpful when it comes to learning new data structures and methods that are specific to a project's design.​
