@@ -85,3 +85,5 @@ The original contribution records are retained below, with the latest implementa
 ## GenAI Use
 
 Armaan used GenAI for the latest implementation update, including SaveManager, waitlist-hour changes, and related integration and tests.
+
+GenAI was not used between D4 and now.
