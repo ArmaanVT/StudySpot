@@ -1,0 +1,13 @@
+What changed from the spec, and why?
+- I think one of the main changes from spec was the dropping of a physical UI, and I think the main reason we dropped this was that it would have been really hard to balance responsibilities. It would likely have required learning a new coding language, which would have complicated things beyond a manageable scope.
+
+What does “separation of concerns” mean to you after this project?
+- For this project, separation of concerns means the way we go about dividing our responsibilities by splitting up a complex problem into smaller parts, and joining them back together to create the main problem we wished to solve.
+
+Where did keeping the model and view apart pay off?
+- The main part where keeping the model and view apart paid off was definitely on the users side by limiting what the user sees, and is allowed to do it make it a lot more digestible and easy to follow for the user. 
+
+What did adding your D4 feature reveal about your design — and what would you draw differently if you started over?
+- 
+Where did MVC feel like overhead, and how did you handle it?
+How did your approach to using GenAI shift across all three projects? (Draw on your GenAI notes from each deliverable.)
