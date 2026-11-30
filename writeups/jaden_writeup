@@ -1,0 +1,7 @@
+For Project 3, I worked on the Queue, Node, and Student classes and wrote tests for them. I also helped decide where validation should happen and revise our original project scope. As we developed the project, we noticed that our specification left out details we needed to figure out ourselves. For example, we had to decide what the queue should do when it was empty, how to remove a student from the middle of the waiting list, and how to keep the remaining students in the right order.
+
+Back in Week 10, I thought separation of concerns mostly meant separating what the user sees from what happens in the code. I now understand that it also means giving each class a clear responsibility. The Queue class, for instance, should manage the students in the queue without handling how the waiting list is displayed or how the user interacts with it.
+
+MVC helped us divide the work so each person could focus on their assigned classes. I could work on the queue logic and test it before the view was finished. At the same time, MVC made communication more important. We had to agree on method signatures and class responsibilities so our parts would fit together when we combined the code.
+
+Looking back, I think our original specification should have explained more clearly how the classes would communicate and what they should do in different situations. That would have made integration easier and prevented some confusion during development.
