@@ -8,6 +8,7 @@ Where did keeping the model and view apart pay off?
 - The main part where keeping the model and view apart paid off was definitely on the users side by limiting what the user sees, and is allowed to do it make it a lot more digestible and easy to follow for the user. 
 
 What did adding your D4 feature reveal about your design — and what would you draw differently if you started over?
-- 
-Where did MVC feel like overhead, and how did you handle it?
+- The adding of D4 features revealed that we could do more with what we had, and if we had changed the foundation of the project, then a lot more could have been added and expanded upon. 
+
 How did your approach to using GenAI shift across all three projects? (Draw on your GenAI notes from each deliverable.)
+- For me, my view on GenAI stayed pretty much the same: I'd use it mostly to find edge cases for tests, and rarely to think of ideas for the project, but it mostly stayed the same across the three projects.
