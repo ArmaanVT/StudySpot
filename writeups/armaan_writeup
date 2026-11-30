@@ -1,0 +1,10 @@
+From the specification document, we changed the functionality of the save manager. Specifically, instead of reading from and writing to a .txt file, we used the serializable interface due to its 
+relatively low complexity and quickness. Prior to this project, I had a relatively good understanding of "separation of concerns." However, after this project, I realized that, in order for 
+something to truly embody "separation of concerns," the specific block or code you work on should (if possible) run independently of the other parts of the project. Keeping the model and view
+apart paid off specifically in our group work. Working on the controller without knowing the specific name and type conventions of my other group members was easier given the strict principle of
+separation of concerns. Adding the D4 feature to our design actually worked well with our group. However, it revealed that we did not embody the "separation of concerns" ideal to the best of our
+ability, since some of our classes in the controller would not run due to naming conventions in the model. If I were to do this differently, I would have each member get an idea of each others 
+naming and type conventions- or enforce strict adherence to the already established specification document. We sometimes felt that MVC created extra overhead, because even simple menu options
+required communcation between the MVC. We handled this by simply pushing forward, as we realized that this model worked beneficially in the end, given all the menu operations we had. My approach
+to GenAI shifted from asking specific prompts, as I did before, to asking general prompts and then learning from those along the way. This may seem counter-intuitive, however, to me, I place a high
+emphasis on learning, rather than having the solution handed to me.
